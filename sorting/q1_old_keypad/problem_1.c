@@ -6,17 +6,17 @@ int main (){
     int keysize[50];
     int pos[2500];
 
-    printf("enter the size of N :");
+    // printf("enter the size of N :");
     scanf("%d",&N);
 
     
-    printf("enter the size of frequencies :");
+    // printf("enter the size of frequencies :");
     for(int i=0;i<N;i++)
         scanf("%d",&freq[i]);
 
-    printf("enter the size of k :");
+    // printf("enter the size of k :");
     scanf("%d",&K);
-    printf("enter the size of keystroke :");
+    // printf("enter the size of keystroke :");
     for(int i=0;i<K;i++)
         scanf("%d",&keysize[i]);
 
